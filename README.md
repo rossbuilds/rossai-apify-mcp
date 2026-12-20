@@ -2,6 +2,8 @@
 
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/rossbuilds/rossai-apify-mcp)
 [![rossbuilds/rossai-apify-mcp MCP server](https://glama.ai/mcp/servers/rossbuilds/rossai-apify-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rossbuilds/rossai-apify-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-rossbuilds-rossai-apify-mcp-03ab146c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-rossbuilds-rossai-apify-mcp-03ab146c)
+
 
 
 MCP server for the public Apify actors published by [appreciative_duct](https://apify.com/appreciative_duct). Each tool starts an Actor run with the Apify API and returns the dataset items.
